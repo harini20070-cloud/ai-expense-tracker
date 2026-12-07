@@ -1,0 +1,15 @@
+{
+  "name": "ai-expense-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartSpend AI Expense Tracker",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
